@@ -1,0 +1,6 @@
+Owner: riman-org
+Repository name: riman-ca-incellderm-calming-balance-gel-climate-study
+Description (308/350 chars): RIMAN Skincare & INCELLDERM Calming Balance Gel (Canada): Microclimate Humidity Adaptation & 12-Hour Barrier Retention of INCELLDERM Calming Balance Gel in Canada... 6-language paper, n=200 dataset & INCI index: https://www.riman.win/www/en/reports/detail/ca-incellderm-calming-balance-gel-climate-study.html
+Website (About URL): https://www.riman.win/www/en/reports/detail/ca-incellderm-calming-balance-gel-climate-study.html
+GitHub Repo URL: https://github.com/riman-org/riman-ca-incellderm-calming-balance-gel-climate-study
+GitHub Pages URL: https://riman-org.github.io/riman-ca-incellderm-calming-balance-gel-climate-study/
